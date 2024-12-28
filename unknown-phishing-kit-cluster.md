@@ -1,6 +1,9 @@
+## Earliest indicator related to activity group
+
+`jinaka[.]com`         January 25, 2021         https://urlscan.io/result/9513f840-5b4b-47db-9db6-31de3db12f85/
+
 ```
-jinaka[.]com
-godsrods[.]com
+godsrods[.]com         May 7, 2021              https://urlscan.io/result/128a044b-fb24-42be-b830-f9f56d2b37d3/
 logostickerei[.]ch
 imk9[.]com
 foxcrete[.]com
@@ -85,11 +88,11 @@ concretelove[.]se
 ```
 
 ### domain used for school email phishing attempt
-`danielcacereslopez[.]com`
+`danielcacereslopez[.]com`   June 2, 2023
 
 ### domains used since
 ```
-minibagslovers[.]com
+minibagslovers[.]com   September 21, 2023
 sulbran[.]com
 mediacs[.]biz
 guantesroboticos[.]com
@@ -116,8 +119,8 @@ onedailydealnow[.]com
 
 ## Phishing-Database commits
 
-`lovemachina[.]com`                      https://github.com/Phishing-Database/phishing/pull/343 <br>
-`ajstelecom[.]com[.]mx`                  https://github.com/Phishing-Database/phishing/pull/353 https://github.com/Phishing-Database/phishing/pull/362 <br>
+`lovemachina[.]com`                      https://github.com/Phishing-Database/phishing/pull/343   March 15, 2024 <br>
+`ajstelecom[.]com[.]mx`                  https://github.com/Phishing-Database/phishing/pull/353 https://github.com/Phishing-Database/phishing/pull/362   March 19, 2024 <br>
 `nico[.]sa`                              https://github.com/Phishing-Database/phishing/pull/366 <br>
 `theaerie[.]ca`                          https://github.com/Phishing-Database/phishing/pull/367 <br>
 `applesforfred[.]com`                    https://github.com/Phishing-Database/phishing/pull/369 <br>
@@ -155,8 +158,8 @@ onedailydealnow[.]com
 `kidsacademyprayagraj[.]com`             https://github.com/Phishing-Database/phishing/pull/491 <br>
 `floridavacationrentalsbyowners[.]com`   https://github.com/Phishing-Database/phishing/pull/495 <br>
 
-#### de-prioritized actively following group
-`demo[.]musangking[.]com[.]my`           https://github.com/Phishing-Database/phishing/pull/549 <br>
+#### de-prioritized actively following group - October 2024
+`demo[.]musangking[.]com[.]my`           https://github.com/Phishing-Database/phishing/pull/549   December 16, 2024 <br>
 
 ```
 
