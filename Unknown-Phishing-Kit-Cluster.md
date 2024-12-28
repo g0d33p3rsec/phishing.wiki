@@ -171,8 +171,22 @@ onedailydealnow[.]com
 `diezestrellas[.]com`                    https://github.com/Phishing-Database/phishing/pull/490 <br>
 `kidsacademyprayagraj[.]com`             https://github.com/Phishing-Database/phishing/pull/491 <br>
 
-
 #### de-prioritized actively following group - October 2024
+
+`astraladvertising[.]com`                https://urlscan.io/search/#page.domain%3Aastraladvertising.com <br>
+`peepaltreeadvertising[.]com`            https://urlscan.io/search/#page.domain%3Apeepaltreeadvertising.com <br>
+`dhananjayshinde[.]com`                  https://urlscan.io/search/#page.domain%3Adhananjayshinde.com <br>
+`moyindia[.]com`                         https://urlscan.io/result/d52bbc4e-ed74-4a2a-b2d7-9b086d3b83f2/ <br>
+`pvcelnuestroguatemala.com`              https://urlscan.io/search/#page.domain%3Apvcelnuestroguatemala.com <br>
+`bulletballgames.com`                    https://urlscan.io/result/089e8261-4095-496d-a6f7-e9d0cc2fd528/ <br>
+`vnsupvc[.]com`                          https://urlscan.io/search/#page.domain:%22vnsupvc.com%22 <br>
+`zowvo[.]com`                            https://urlscan.io/search/#page.domain%3Azowvo.com <br>
+`kpd34[.]ru`                             https://urlscan.io/search/#page.domain%3Akpd34.ru <br>
+`mahakaltools[.]in`                      https://urlscan.io/search/#page.domain%3Amahakaltools.in <br>
+`camping[.]pantanal[.]ch`                https://urlscan.io/result/b9554f3e-cc3e-47fb-a0ea-4dc6470b0651/ <br>
+`alcollegeofeducation[.]org`             https://urlscan.io/search/#page.domain%3Aalcollegeofeducation.org <br>
+
+
 `demo[.]musangking[.]com[.]my`           https://github.com/Phishing-Database/phishing/pull/549   December 16, 2024 <br>
 
 [Virus Total collection](https://www.virustotal.com/gui/collection/5b7e996c553034dddc8c690ea6be0adb3182b0fa96ce6a8b29627e165fb47f38)
