@@ -116,39 +116,47 @@ onedailydealnow[.]com
 
 ## Phishing-Database commits
 
-`lovemachina[.]com`                https://github.com/Phishing-Database/phishing/pull/343 <br>
-`ajstelecom[.]com[.]mx`            https://github.com/Phishing-Database/phishing/pull/353 https://github.com/Phishing-Database/phishing/pull/362 <br>
-`nico[.]sa`                        https://github.com/Phishing-Database/phishing/pull/366 <br>
-`theaerie[.]ca`                    https://github.com/Phishing-Database/phishing/pull/367 <br>
-`applesforfred[.]com`              https://github.com/Phishing-Database/phishing/pull/369 <br>
-`iwan2travel[.]com`                https://github.com/Phishing-Database/phishing/pull/370 <br>
-`littleswanaircon[.]com[.]sg`      https://github.com/Phishing-Database/phishing/pull/372 <br>
-`westernautomobileassembly[.]com`  https://github.com/Phishing-Database/phishing/pull/376 <br>
-`azezieldraconous[.]com`           https://github.com/Phishing-Database/phishing/pull/381 <br>
-`foreverfarley[.]com`              https://github.com/Phishing-Database/phishing/pull/387 <br>
-`safecartusa[.]com`                https://github.com/Phishing-Database/phishing/pull/391 <br>
-`jestertunes[.]com`                https://github.com/Phishing-Database/phishing/pull/393 <br>
-`technowide[.]com[.]tr`            https://github.com/Phishing-Database/phishing/pull/396 <br>
-`carnesboinobre[.]com[.]br`        https://github.com/Phishing-Database/phishing/pull/398 <br>
-`englishplusmore[.]com`            https://github.com/Phishing-Database/phishing/pull/404 <br>
-`bkengineersindia[.]com`           https://github.com/Phishing-Database/phishing/pull/405 <br>
-`pescacancun[.]com`                https://github.com/Phishing-Database/phishing/pull/406 <br>
-`wisbechguide[.]uk`                https://github.com/Phishing-Database/phishing/pull/408 <br>
-`cantabriaeventos.com`             https://github.com/Phishing-Database/phishing/pull/410 <br>
-`brunotasso[.]com[.]br`            https://github.com/Phishing-Database/phishing/pull/413 <br>
-`bersowir[.]org`                   https://github.com/Phishing-Database/phishing/pull/413 <br>
-`cbcaps[.]shop`                    https://github.com/Phishing-Database/phishing/pull/417 <br>
-`race2zerogolf.za.com`             https://github.com/Phishing-Database/phishing/pull/418 <br>
-`ijconnects[.]com`                 https://github.com/Phishing-Database/phishing/pull/421 <br>
-`ergoterapiacaribu[.]ch`           https://github.com/Phishing-Database/phishing/pull/426 <br>
-`abcmueblesbogota[.]com`           https://github.com/Phishing-Database/phishing/pull/432 <br>
-`reluzformaturas[.]com[.]br`       https://github.com/Phishing-Database/phishing/pull/435 <br>
-`intrinsicisle[.]za[.]com`         https://github.com/Phishing-Database/phishing/pull/452 <br>
-`havenhills[.]za[.]com`            https://github.com/Phishing-Database/phishing/pull/459 <br>
-`lebomashilo[.]co[.]za`            https://github.com/Phishing-Database/phishing/pull/462 <br>
-`benyex[.]cl`                      https://github.com/Phishing-Database/phishing/pull/468 <br>
-`albapietra[.]com[.]br`            https://github.com/Phishing-Database/phishing/pull/479 <br>
+`lovemachina[.]com`                      https://github.com/Phishing-Database/phishing/pull/343 <br>
+`ajstelecom[.]com[.]mx`                  https://github.com/Phishing-Database/phishing/pull/353 https://github.com/Phishing-Database/phishing/pull/362 <br>
+`nico[.]sa`                              https://github.com/Phishing-Database/phishing/pull/366 <br>
+`theaerie[.]ca`                          https://github.com/Phishing-Database/phishing/pull/367 <br>
+`applesforfred[.]com`                    https://github.com/Phishing-Database/phishing/pull/369 <br>
+`iwan2travel[.]com`                      https://github.com/Phishing-Database/phishing/pull/370 <br>
+`littleswanaircon[.]com[.]sg`            https://github.com/Phishing-Database/phishing/pull/372 <br>
+`westernautomobileassembly[.]com`        https://github.com/Phishing-Database/phishing/pull/376 <br>
+`azezieldraconous[.]com`                 https://github.com/Phishing-Database/phishing/pull/381 <br>
+`foreverfarley[.]com`                    https://github.com/Phishing-Database/phishing/pull/387 <br>
+`safecartusa[.]com`                      https://github.com/Phishing-Database/phishing/pull/391 <br>
+`jestertunes[.]com`                      https://github.com/Phishing-Database/phishing/pull/393 <br>
+`technowide[.]com[.]tr`                  https://github.com/Phishing-Database/phishing/pull/396 <br>
+`carnesboinobre[.]com[.]br`              https://github.com/Phishing-Database/phishing/pull/398 <br>
+`englishplusmore[.]com`                  https://github.com/Phishing-Database/phishing/pull/404 <br>
+`bkengineersindia[.]com`                 https://github.com/Phishing-Database/phishing/pull/405 <br>
+`pescacancun[.]com`                      https://github.com/Phishing-Database/phishing/pull/406 <br>
+`wisbechguide[.]uk`                      https://github.com/Phishing-Database/phishing/pull/408 <br>
+`cantabriaeventos.com`                   https://github.com/Phishing-Database/phishing/pull/410 <br>
+`brunotasso[.]com[.]br`                  https://github.com/Phishing-Database/phishing/pull/413 <br>
+`bersowir[.]org`                         https://github.com/Phishing-Database/phishing/pull/413 <br>
+`cbcaps[.]shop`                          https://github.com/Phishing-Database/phishing/pull/417 <br>
+`race2zerogolf.za.com`                   https://github.com/Phishing-Database/phishing/pull/418 <br>
+`ijconnects[.]com`                       https://github.com/Phishing-Database/phishing/pull/421 <br>
+`ergoterapiacaribu[.]ch`                 https://github.com/Phishing-Database/phishing/pull/426 <br>
+`abcmueblesbogota[.]com`                 https://github.com/Phishing-Database/phishing/pull/432 <br>
+`reluzformaturas[.]com[.]br`             https://github.com/Phishing-Database/phishing/pull/435 <br>
+`intrinsicisle[.]za[.]com`               https://github.com/Phishing-Database/phishing/pull/452 <br>
+`havenhills[.]za[.]com`                  https://github.com/Phishing-Database/phishing/pull/459 <br>
+`lebomashilo[.]co[.]za`                  https://github.com/Phishing-Database/phishing/pull/462 <br>
+`benyex[.]cl`                            https://github.com/Phishing-Database/phishing/pull/468 <br>
+`albapietra[.]com[.]br`                  https://github.com/Phishing-Database/phishing/pull/479 <br>
+`craigbrimm.com`                         https://github.com/Phishing-Database/phishing/pull/480 <br>
+`draschool[.]org`                        https://github.com/Phishing-Database/phishing/pull/488 <br>
+`blueevolution[.]it`                     https://github.com/Phishing-Database/phishing/pull/489 <br>
+`diezestrellas[.]com`                    https://github.com/Phishing-Database/phishing/pull/490 <br>
+`kidsacademyprayagraj[.]com`             https://github.com/Phishing-Database/phishing/pull/491 <br>
+`floridavacationrentalsbyowners[.]com`   https://github.com/Phishing-Database/phishing/pull/495 <br>
 
+#### de-prioritized actively following group
+`demo[.]musangking[.]com[.]my`           https://github.com/Phishing-Database/phishing/pull/549 <br>
 
 ```
 
