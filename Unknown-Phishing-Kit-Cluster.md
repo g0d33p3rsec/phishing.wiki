@@ -161,7 +161,4 @@ onedailydealnow[.]com
 #### de-prioritized actively following group - October 2024
 `demo[.]musangking[.]com[.]my`           https://github.com/Phishing-Database/phishing/pull/549   December 16, 2024 <br>
 
-```
-
-
-```
+[Virus Total collection](https://www.virustotal.com/gui/collection/5b7e996c553034dddc8c690ea6be0adb3182b0fa96ce6a8b29627e165fb47f38)
