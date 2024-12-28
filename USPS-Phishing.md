@@ -1,0 +1,69 @@
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/petty/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/petty/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+
+* 129.226.206.133
+* 156.244.41.195
+* 162.62.222.251
+* 170.106.187.236
+* 170.106.199.220
+* 170.106.74.49
+* 192.3.55.217
+* 198.11.183.177
+* 23.249.20.36
+* 43.130.13.194
+* 43.130.2.48
+* 43.130.40.16
+* 43.130.41.142
+* 43.135.128.131
+* 43.135.138.109
+* 43.135.172.104
+* 43.153.108.136
+* 43.153.30.142
+* 43.153.35.169
+* 43.153.5.150
+* 43.153.59.85
+* 43.153.60.186
+* 43.153.68.207
+* 43.153.71.53
+* 43.153.71.57
+* 43.153.72.198
+* 43.153.8.20
+* 43.153.87.188
+* 43.153.93.24
+* 43.153.97.136
+* 43.159.146.246
+* 47.251.120.224
+* 47.251.79.134
+* 47.252.26.67
+* 47.252.44.197
+* 47.253.140.133
+* 47.253.228.249
+* 49.51.180.156
+* 49.51.186.193
+* 49.51.195.48
+* 8.221.101.91
+* 8.221.106.55
+
+
+
+</body>
+
+</html>
