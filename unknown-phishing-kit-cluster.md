@@ -114,6 +114,8 @@ cedarwoodhomes[.]com[.]au
 onedailydealnow[.]com
 ```
 
+## Phishing-Database commits
+
 `lovemachina[.]com`                https://github.com/Phishing-Database/phishing/pull/343 <br>
 `ajstelecom[.]com[.]mx`            https://github.com/Phishing-Database/phishing/pull/353 https://github.com/Phishing-Database/phishing/pull/362 <br>
 `nico[.]sa`                        https://github.com/Phishing-Database/phishing/pull/366 <br>
@@ -126,21 +128,24 @@ onedailydealnow[.]com
 `foreverfarley[.]com`              https://github.com/Phishing-Database/phishing/pull/387 <br>
 `safecartusa[.]com`                https://github.com/Phishing-Database/phishing/pull/391 <br>
 `jestertunes[.]com`                https://github.com/Phishing-Database/phishing/pull/393 <br>
+`technowide[.]com[.]tr`            https://github.com/Phishing-Database/phishing/pull/396 <br>
+`carnesboinobre[.]com[.]br`        https://github.com/Phishing-Database/phishing/pull/398 <br>
+`englishplusmore[.]com`            https://github.com/Phishing-Database/phishing/pull/404 <br>
+`bkengineersindia[.]com`           https://github.com/Phishing-Database/phishing/pull/405 <br>
+`pescacancun[.]com`                https://github.com/Phishing-Database/phishing/pull/406 <br>
+`wisbechguide[.]uk`                https://github.com/Phishing-Database/phishing/pull/408 <br>
+`cantabriaeventos.com`             https://github.com/Phishing-Database/phishing/pull/410 <br>
+`brunotasso[.]com[.]br`            https://github.com/Phishing-Database/phishing/pull/413 <br>
+`bersowir[.]org`                   https://github.com/Phishing-Database/phishing/pull/413 <br>
+`cbcaps[.]shop`                    https://github.com/Phishing-Database/phishing/pull/417 <br>
+`race2zerogolf.za.com`             https://github.com/Phishing-Database/phishing/pull/418 <br>
+`ijconnects[.]com`                 https://github.com/Phishing-Database/phishing/pull/421 <br>
+`ergoterapiacaribu[.]ch`           https://github.com/Phishing-Database/phishing/pull/426 <br>
+`abcmueblesbogota[.]com`           https://github.com/Phishing-Database/phishing/pull/432 <br>
+`reluzformaturas[.]com[.]br`       https://github.com/Phishing-Database/phishing/pull/435 <br>   
+
 
 ```
-technowide[.]com[.]tr
-carnesboinobre[.]com[.]br
-englishplusmore[.]com
-bkengineersindia[.]com
-pescacancun[.]com
-wisbechguide[.]uk
-brunotasso[.]com[.]br
-bersowir[.]org
-cbcaps[.]shop
-ijconnects[.]com
-ergoterapiacaribu[.]ch
-abcmueblesbogota[.]com
-reluzformaturas[.]com[.]br
 intrinsicisle[.]za[.]com
 havenhills[.]za[.]com
 ```
