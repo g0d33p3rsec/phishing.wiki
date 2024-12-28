@@ -108,7 +108,10 @@ tempoorestaurant[.]com
 vehicleutilityladder[.]com
 cedarwoodhomes[.]com[.]au
 onedailydealnow[.]com
-lovemachina[.]com
+```
+`lovemachina[.]com`   https://github.com/Phishing-Database/phishing/pull/343
+
+```
 ajstelecom[.]com[.]mx
 nico[.]sa
 theaerie[.]ca
