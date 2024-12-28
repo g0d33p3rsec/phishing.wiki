@@ -170,7 +170,7 @@ onedailydealnow[.]com
 `blueevolution[.]it`                     https://github.com/Phishing-Database/phishing/pull/489 <br>
 `diezestrellas[.]com`                    https://github.com/Phishing-Database/phishing/pull/490 <br>
 `kidsacademyprayagraj[.]com`             https://github.com/Phishing-Database/phishing/pull/491 <br>
-`floridavacationrentalsbyowners[.]com`   https://github.com/Phishing-Database/phishing/pull/495 <br>
+
 
 #### de-prioritized actively following group - October 2024
 `demo[.]musangking[.]com[.]my`           https://github.com/Phishing-Database/phishing/pull/549   December 16, 2024 <br>
