@@ -63,8 +63,10 @@ cabinet-via[.]com
 jomosoftware[.]tech
 lemunuzzaman[.]com
 alex-wohl[.]fr
+```
 
 #### started using Nuxt.js for phishing kit front-end
+```
 fodyem[.]com
 equilibre-asso[.]org
 blacknativebeauty[.]com
@@ -80,11 +82,13 @@ novapro[.]com[.]tr
 nipunhospital[.]com
 demuseasia[.]com
 concretelove[.]se
+```
 
 ### domain used for school email phishing attempt
-danielcacereslopez[.]com
+`danielcacereslopez[.]com`
 
 ### domains used since
+```
 minibagslovers[.]com
 sulbran[.]com
 mediacs[.]biz
@@ -109,20 +113,21 @@ vehicleutilityladder[.]com
 cedarwoodhomes[.]com[.]au
 onedailydealnow[.]com
 ```
-`lovemachina[.]com`   https://github.com/Phishing-Database/phishing/pull/343
+
+`lovemachina[.]com`                https://github.com/Phishing-Database/phishing/pull/343 <br>
+`ajstelecom[.]com[.]mx`            https://github.com/Phishing-Database/phishing/pull/353 https://github.com/Phishing-Database/phishing/pull/362 <br>
+`nico[.]sa`                        https://github.com/Phishing-Database/phishing/pull/366 <br>
+`theaerie[.]ca`                    https://github.com/Phishing-Database/phishing/pull/367 <br>
+`applesforfred[.]com`              https://github.com/Phishing-Database/phishing/pull/369 <br>
+`iwan2travel[.]com`                https://github.com/Phishing-Database/phishing/pull/370 <br>
+`littleswanaircon[.]com[.]sg`      https://github.com/Phishing-Database/phishing/pull/372 <br>
+`westernautomobileassembly[.]com`  https://github.com/Phishing-Database/phishing/pull/376 <br>
+`azezieldraconous[.]com`           https://github.com/Phishing-Database/phishing/pull/381 <br>
+`foreverfarley[.]com`              https://github.com/Phishing-Database/phishing/pull/387 <br>
+`safecartusa[.]com`                https://github.com/Phishing-Database/phishing/pull/391 <br>
+`jestertunes[.]com`                https://github.com/Phishing-Database/phishing/pull/393 <br>
 
 ```
-ajstelecom[.]com[.]mx
-nico[.]sa
-theaerie[.]ca
-applesforfred[.]com
-iwan2travel[.]com
-littleswanaircon[.]com[.]sg
-westernautomobileassembly[.]com
-azezieldraconous[.]com
-foreverfarley[.]com
-safecartusa[.]com
-jestertunes[.]com
 technowide[.]com[.]tr
 carnesboinobre[.]com[.]br
 englishplusmore[.]com
