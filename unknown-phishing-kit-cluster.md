@@ -142,10 +142,15 @@ onedailydealnow[.]com
 `ijconnects[.]com`                 https://github.com/Phishing-Database/phishing/pull/421 <br>
 `ergoterapiacaribu[.]ch`           https://github.com/Phishing-Database/phishing/pull/426 <br>
 `abcmueblesbogota[.]com`           https://github.com/Phishing-Database/phishing/pull/432 <br>
-`reluzformaturas[.]com[.]br`       https://github.com/Phishing-Database/phishing/pull/435 <br>   
+`reluzformaturas[.]com[.]br`       https://github.com/Phishing-Database/phishing/pull/435 <br>
+`intrinsicisle[.]za[.]com`         https://github.com/Phishing-Database/phishing/pull/452 <br>
+`havenhills[.]za[.]com`            https://github.com/Phishing-Database/phishing/pull/459 <br>
+`lebomashilo[.]co[.]za`            https://github.com/Phishing-Database/phishing/pull/462 <br>
+`benyex[.]cl`                      https://github.com/Phishing-Database/phishing/pull/468 <br>
+`albapietra[.]com[.]br`            https://github.com/Phishing-Database/phishing/pull/479 <br>
 
 
 ```
-intrinsicisle[.]za[.]com
-havenhills[.]za[.]com
+
+
 ```
