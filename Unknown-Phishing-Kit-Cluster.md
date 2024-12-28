@@ -1,3 +1,16 @@
+![Screenshot 2024-12-27 231038](https://github.com/user-attachments/assets/ced9ff64-213c-4917-b3b3-d6218c631d15)
+![image](https://github.com/user-attachments/assets/2fc34bb2-ea46-49d0-ad9a-b13bdb1ccd65)
+
+This was the second lure I received to my student email address using the same target URI in two days.
+
+![Recording](https://github.com/user-attachments/assets/01c7df24-c57b-4e25-b855-d756b0fed4f7)
+
+https://urlscan.io/result/9b92f3f8-4e17-45ae-9de2-447a7a767c7b/#transactions
+![Screenshot 2024-12-27 233859](https://github.com/user-attachments/assets/879a7003-e303-4202-9912-7bf6a4869938)
+
+I decided to pivot on the image host.
+https://urlscan.io/search/#imagizer.imageshack.com (look for base64 URIs).
+
 ## Earliest indicator related to activity group
 
 `jinaka[.]com`         January 25, 2021         https://urlscan.io/result/9513f840-5b4b-47db-9db6-31de3db12f85/
