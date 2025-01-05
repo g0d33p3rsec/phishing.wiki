@@ -188,6 +188,7 @@ onedailydealnow[.]com
 
 
 `demo[.]musangking[.]com[.]my`           https://github.com/Phishing-Database/phishing/pull/549   December 16, 2024 <br>
+`bohlepropiedades[.]com`                 https://github.com/Phishing-Database/phishing/pull/631   January 5, 2025 <br>
 
 [Virus Total collection](https://www.virustotal.com/gui/collection/5b7e996c553034dddc8c690ea6be0adb3182b0fa96ce6a8b29627e165fb47f38)
 
@@ -298,4 +299,52 @@ https://imagizer.imageshack.com/img924/9149/D5ZO6S.jpg
 https://imagizer.imageshack.com/img924/9199/HtbjRS.jpg
 https://imagizer.imageshack.com/img924/962/USiEPP.jpg
 https://imagizer.imageshack.com/img924/9705/kYQ7rj.jpg
+https://imagizer.imageshack.com/img923/3462/jn2ZxO.jpg
+https://imagizer.imageshack.com/img923/7638/AKR4gf.jpg
+https://imagizer.imageshack.com/img922/227/bwY78E.jpg
+https://imagizer.imageshack.com/img922/8605/eII6oA.jpg
+https://imagizer.imageshack.com/img922/3770/b8W8Li.jpg
+https://imagizer.imageshack.com/img924/7025/eylqun.jpg
+https://imagizer.imageshack.com/img924/647/jAv2my.jpg
+https://imagizer.imageshack.com/img922/6047/MmQ5e9.jpg
+https://imagizer.imageshack.com/img923/2284/7QVYRQ.jpg
+https://imagizer.imageshack.com/img923/1240/fJLxOm.jpg
+https://imagizer.imageshack.com/img923/8752/2V8o68.jpg
+https://imagizer.imageshack.com/img922/9182/LVjCgb.jpg
+https://imagizer.imageshack.com/img923/5258/yJC6Ne.jpg
+https://imagizer.imageshack.com/img922/6101/B80s00.jpg
+https://imagizer.imageshack.com/img922/4754/hF3SiV.jpg
+https://imagizer.imageshack.com/img924/9461/73t8aq.png
+https://imagizer.imageshack.com/img924/3420/H0A7rG.jpg
+https://imagizer.imageshack.com/img924/1897/uq2ZFg.jpg
+https://imagizer.imageshack.com/img922/5135/eWm4ie.jpg
+https://imagizer.imageshack.com/img923/4982/TYb06w.jpg
+https://imagizer.imageshack.com/img924/754/nrvoSA.jpg
+https://imagizer.imageshack.com/img923/1294/9BEamF.jpg
+https://imagizer.imageshack.com/img922/5426/TiNGVQ.jpg
+https://imagizer.imageshack.com/img922/3999/qEZSZ5.png
+https://imagizer.imageshack.com/img923/9075/J6fwjc.jpg
+https://imagizer.imageshack.com/img922/6886/aYjOnH.jpg
+https://imagizer.imageshack.com/img922/8223/QMSnu1.jpg
+https://imagizer.imageshack.com/img924/6782/SvUYWM.jpg
+https://imagizer.imageshack.com/img924/5586/gTr5BB.jpg
+https://imagizer.imageshack.com/img922/2017/Q3Gp5t.png
+https://imagizer.imageshack.com/img924/6216/IVLiXw.jpg
+https://imagizer.imageshack.com/img924/6216/IVLiXw.jpg
+https://imagizer.imageshack.com/img923/9959/zjBVtF.jpg
+https://imagizer.imageshack.com/img922/1883/r84i3H.jpg
+https://imagizer.imageshack.com/img923/4744/YTaBtK.jpg
+https://imagizer.imageshack.com/img922/4734/rxRtMH.png
+https://imagizer.imageshack.com/img923/4679/1tivIi.png
+https://imagizer.imageshack.com/img922/8400/Ddwl5I.jpg
+https://imagizer.imageshack.com/img923/3060/hUpW7B.jpg
+https://imagizer.imageshack.com/img922/2810/QghWSi.jpg
+https://imagizer.imageshack.com/img923/4215/zPJdNs.jpg
+https://imagizer.imageshack.com/img922/9600/r86MBY.jpg
+https://imagizer.imageshack.com/img922/6101/B80s00.jpg
+https://imagizer.imageshack.com/img923/7195/wpo8kg.jpg
+https://imagizer.imageshack.com/img923/7638/AKR4gf.jpg
+https://imagizer.imageshack.com/img922/7815/VmIJvf.png
+https://imagizer.imageshack.com/img923/6606/YlDuHs.png
+https://imagizer.imageshack.com/img923/6310/lttY4S.jpg
 ```
