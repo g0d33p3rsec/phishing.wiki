@@ -189,6 +189,30 @@ onedailydealnow[.]com
 
 `demo[.]musangking[.]com[.]my`           https://github.com/Phishing-Database/phishing/pull/549   December 16, 2024 <br>
 `bohlepropiedades[.]com`                 https://github.com/Phishing-Database/phishing/pull/631   January 5, 2025 <br>
+`consultedigital[.]com`                  https://github.com/Phishing-Database/phishing/pull/680   January 16, 2025 <br>
+`workmyweb[.]ro`                         https://github.com/Phishing-Database/phishing/pull/721   January 25, 2025 <br>
+`portalunimedcrs[.]com[.]br`             https://github.com/Phishing-Database/phishing/pull/725   January 27, 2025 <br>
+`mbnutsstore[.]com`                      https://github.com/Phishing-Database/phishing/pull/727   January 27, 2025 <br>
+`neroendustri[.]com`                     https://github.com/Phishing-Database/phishing/pull/729   January 29, 2025 <br>
+`tojsat[.]net`                           https://github.com/Phishing-Database/phishing/pull/738   February 1, 2025 <br>
+`sonuforpeoplefoundation[.]org`          https://github.com/Phishing-Database/phishing/pull/744   February 3, 2025 <br>
+
+
+
+`speedexlojistik[.]com`                  https://github.com/Phishing-Database/phishing/pull/819   May 18, 2025 <br>
+`academicagent[.]net`                    https://github.com/Phishing-Database/phishing/pull/823   May 19, 2025 <br>
+
+
+`bursaparkeustasi[.]com`                 https://urlscan.io/search/#page.domain%3Abursaparkeustasi.com      June 10, 2025 - present <br>
+`zoomdeportivoweb[.]com[.]ar`            https://urlscan.io/search/#page.domain%3Azoomdeportivoweb.com.ar   July 22, 2025 <br>
+`yoraraenergie[.]co[.]za`                https://urlscan.io/search/#page.domain%3Ayoraraenergie.co.za       July 24, 2025 - August 3, 2025 <br>
+
+`danmartin[.]ro`                         https://github.com/Phishing-Database/phishing/pull/869   August 11, 2025 <br>
+`catenacciovintage[.]com`                https://github.com/Phishing-Database/phishing/pull/878   August 13, 2025 <br>
+`catenacciovintage[.]com`                https://github.com/Phishing-Database/phishing/pull/881   August 16, 2025 <br>
+
+
+
 
 [Virus Total collection](https://www.virustotal.com/gui/collection/5b7e996c553034dddc8c690ea6be0adb3182b0fa96ce6a8b29627e165fb47f38)
 
