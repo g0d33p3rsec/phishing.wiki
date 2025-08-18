@@ -227,7 +227,7 @@ onedailydealnow[.]com
 
 `danmartin[.]ro`                         https://github.com/Phishing-Database/phishing/pull/869             August 11, 2025 <br>
 `catenacciovintage[.]com`                https://github.com/Phishing-Database/phishing/pull/878             August 13, 2025 <br>
-`catenacciovintage[.]com`                https://github.com/Phishing-Database/phishing/pull/881             August 16, 2025 <br>
+
 
 
 
