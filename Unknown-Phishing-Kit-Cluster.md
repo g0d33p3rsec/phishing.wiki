@@ -195,21 +195,39 @@ onedailydealnow[.]com
 `mbnutsstore[.]com`                      https://github.com/Phishing-Database/phishing/pull/727   January 27, 2025 <br>
 `neroendustri[.]com`                     https://github.com/Phishing-Database/phishing/pull/729   January 29, 2025 <br>
 `tojsat[.]net`                           https://github.com/Phishing-Database/phishing/pull/738   February 1, 2025 <br>
-`sonuforpeoplefoundation[.]org`          https://github.com/Phishing-Database/phishing/pull/744   February 3, 2025 <br>
+`sonuforpeoplefoundation[.]org`          https://github.com/Phishing-Database/phishing/pull/744   February 3, 2025 - February 4, 2025 <br>
 
-
-
-`speedexlojistik[.]com`                  https://github.com/Phishing-Database/phishing/pull/819   May 18, 2025 <br>
-`academicagent[.]net`                    https://github.com/Phishing-Database/phishing/pull/823   May 19, 2025 <br>
-
-
-`bursaparkeustasi[.]com`                 https://urlscan.io/search/#page.domain%3Abursaparkeustasi.com      June 10, 2025 - present <br>
+`inspecthistoryusa[.]com`                https://urlscan.io/search/#page.domain%3Ainspecthistoryusa.com     February 6, 2025 - February 7, 2025 <br>
+`jwworldedge[.]com`                      https://urlscan.io/search/#page.domain%3Ajwworldedge.com           February 12, 2025 - February 13, 2025 <br>
+`it[.]rlc[.]org`                         https://urlscan.io/search/#page.domain%3Ait.rlc.org                February 14, 2025 - February 26, 2025 <br>
+`rehberlikvearastirmamerkezi.com.tr`     https://urlscan.io/search/#page.domain%3Arehberlikvearastirmamerkezi.com.tr February 20, 2025 - February 28, 2025 <br>
+`keyproducoes[.]com[.]br`                https://urlscan.io/search/#page.domain%3Akeyproducoes.com.br       March 4, 2025 - March 12, 2025 <br>
+`nn-studios[.]ro`                        https://urlscan.io/search/#page.domain%3Ann-studios.ro             March 13, 2025 <br>
+`mh[.]kichqnl5[.]sa[.]com`               https://urlscan.io/search/#page.domain%3Amh.kichqnl5.sa.com        March 14, 2025 <br>
+`www[.]questionsaboutcanada[.]com`       https://urlscan.io/search/#page.domain%3Aquestionsaboutcanada.com  March 18, 2025 -March 19, 2025 <br>
+`ziston[.]store`                         https://urlscan.io/search/#page.domain%3Aziston.store              March 21, 2025 - March 23, 2025 <br>
+`legaz[.]es`                             https://urlscan.io/search/#page.domain%3Alegaz.es                  March 24, 2025 - April 23, 2025 <br>
+`colegiobatistasm[.]com[.]br`            https://urlscan.io/search/#page.domain%3Acolegiobatistasm.com.br   April 24, 2025 <br>
+`danila98[.]ru`                          https://urlscan.io/search/#page.domain%3Adanila98.ru               April 25, 2025 - April 27, 2025 <br>
+`haoplumbing[.]com`                      https://urlscan.io/search/#page.domain%3Ahaoplumbing.com           May 3, 2025 - May 4, 2025 <br>
+`nefedovprog[.]ru`                       https://urlscan.io/search/#page.domain%3Anefedovprog.ru            May 5, 2025 - May 6, 2025 <br>
+`goldenstatehayinc[.]com`                https://urlscan.io/search/#page.domain%3Agoldenstatehayinc.com     May 7, 2025 - May 15, 2025 <br>
+`speedexlojistik[.]com`                  https://github.com/Phishing-Database/phishing/pull/819             May 18, 2025 <br>
+`academicagent[.]net`                    https://github.com/Phishing-Database/phishing/pull/823             May 19, 2025 - July 9, 2025 <br>
+`mentheaparis[.]fr`                      https://urlscan.io/search/#page.domain%3Amentheaparis.fr           May 30, 2025 - June 4, 2025
+`soleritraders[.]com`                    https://urlscan.io/search/#page.domain%3Asoleritraders.com         June 3, 2025 - June 6, 2025
+`bursaparkeustasi[.]com`                 https://github.com/Phishing-Database/phishing/pull/890             June 10, 2025 - present <br>
+`api[.]mgcconsultoria[.]com[.]br`        https://urlscan.io/search/#page.domain%3Aapi.mgcconsultoria.com.br June 27, 2025 <br>
+`esmrepresentacoes[.]com[.]br`           https://urlscan.io/search/#page.domain%3Aesmrepresentacoes.com.br  July 1, 2025 - July 5, 2025 <br>
+`alphaderma[.]co[.]uk`                   https://urlscan.io/search/#page.domain%3Aalphaderma.co.uk          July 13, 2025 - July 15, 2025 <br>
+`medsculpt[.]co[.]za`                    https://urlscan.io/search/#page.domain%3Amedsculpt.co.za           July 16, 2025 - July 17, 2025 <br>
+`visteb[.]ir`                            https://urlscan.io/search/#page.domain%3Avisteb.ir                 July 19, 2025 - July 21, 2025 <br>
 `zoomdeportivoweb[.]com[.]ar`            https://urlscan.io/search/#page.domain%3Azoomdeportivoweb.com.ar   July 22, 2025 <br>
 `yoraraenergie[.]co[.]za`                https://urlscan.io/search/#page.domain%3Ayoraraenergie.co.za       July 24, 2025 - August 3, 2025 <br>
 
-`danmartin[.]ro`                         https://github.com/Phishing-Database/phishing/pull/869   August 11, 2025 <br>
-`catenacciovintage[.]com`                https://github.com/Phishing-Database/phishing/pull/878   August 13, 2025 <br>
-`catenacciovintage[.]com`                https://github.com/Phishing-Database/phishing/pull/881   August 16, 2025 <br>
+`danmartin[.]ro`                         https://github.com/Phishing-Database/phishing/pull/869             August 11, 2025 <br>
+`catenacciovintage[.]com`                https://github.com/Phishing-Database/phishing/pull/878             August 13, 2025 <br>
+`catenacciovintage[.]com`                https://github.com/Phishing-Database/phishing/pull/881             August 16, 2025 <br>
 
 
 
