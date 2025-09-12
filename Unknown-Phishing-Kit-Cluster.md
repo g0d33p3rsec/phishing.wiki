@@ -16,220 +16,202 @@ https://urlscan.io/search/#imagizer.imageshack.com (look for base64 URIs).
 
 `jinaka[.]com`         January 25, 2021         https://urlscan.io/result/9513f840-5b4b-47db-9db6-31de3db12f85/
 
-```
-godsrods[.]com         May 7, 2021              https://urlscan.io/result/128a044b-fb24-42be-b830-f9f56d2b37d3/
-logostickerei[.]ch
-imk9[.]com
-foxcrete[.]com
-ipfwstudenthousing[.]com
-rivervalleyrvatlakeconroe[.]com
-rprconventioncentre[.]com
-yashinstagrocers[.]ca
-worldsafaritravel[.]com
-skylinecrete[.]com
-amoonstonejewel[.]com
-thecondomproject[.]org
-fashiongearhk[.]com
-budsbud[.]com
-radiocakrabandung[.]com
-uitcase[.]com
-karencheng[.]com[.]au
-maximrecovery[.]co[.]uk
-microcorporate[.]com
-vintagecafeandbar[.]com
-clikali[.]re
-zemcon[.]com[.]pk
-intranet[.]semae[.]rs[.]gov[.]br
-divinemoving[.]site
-wrightcomputing[.]com
-www[.]beautyart[.]tn
-isgrioja[.]com
-iteeseyehospital[.]com
-le194[.]fr
-jilbab[.]ir
-fanikishadvertising[.]com
-gas[.]inf[.]br
-onlytarikul[.]info
-intellactgn[.]com
-premierforestry[.]net
-unistartg[.]com
-ufabetsc[.]com
-www[.]fin45[.]net
-kissmyball[.]com
-hcnconnect[.]in
-kreondsc[.]com
-kek-technik[.]com
-ndm-gmbh[.]ch
-cefnogi[.]com
-cryptocurrencyhq[.]org
-bestbusinessvideos[.]net
-antlertrader[.]com
-divinesupportedliving[.]co[.]uk
-dsjuliette[.]com
-stihec[.]si
-decouvrir-lemonde[.]com
-casibel[.]fr
-elclubdelamama[.]com
-optimii[.]be
-epistemeinstituto[.]com
-ilqaa[.]com
-redgeraniumrestaurant[.]com
-rapaire[.]org
-rubberflooringindonesia[.]com
-cabinet-via[.]com
-jomosoftware[.]tech
-lemunuzzaman[.]com
-alex-wohl[.]fr
-```
-
-#### started using Nuxt.js for phishing kit front-end
-```
-fodyem[.]com
-equilibre-asso[.]org
-blacknativebeauty[.]com
-lavieillechouette[.]fr
-greenmarine[.]fr
-menuiserieanile[.]fr
-gtgamestudios[.]com
-jgms[.]fr
-benjaminbocquet[.]fr
-romain-rissoan[.]fr
-gi-web[.]fr
-novapro[.]com[.]tr
-nipunhospital[.]com
-demuseasia[.]com
-concretelove[.]se
-```
-
-# domain used for school email phishing attempt
-`danielcacereslopez[.]com`   June 2, 2023
-
-## domains used since
-```
-minibagslovers[.]com   September 21, 2023
-sulbran[.]com
-mediacs[.]biz
-guantesroboticos[.]com
-repaircenterja[.]com
-bymasa[.]shop
-sushi32[.]ru
-festivalfomaric-dla[.]com
-atlasimi[.]mx
-alformation54[.]fr
-zoriivo[.]com
-vosspsychology[.]com[.]au
-tiendamerik[.]net
-sheffergallery[.]com
-firrifm[.]com
-sattayb[.]com
-mklogistics[.]com[.]pk
-flighttouch[.]com
-mymetathesis[.]org
-tempoorestaurant[.]com
-vehicleutilityladder[.]com
-cedarwoodhomes[.]com[.]au
-onedailydealnow[.]com
-```
-
-## Phishing-Database commits
-
-`lovemachina[.]com`                      https://github.com/Phishing-Database/phishing/pull/343   March 15, 2024 <br>
-`ajstelecom[.]com[.]mx`                  https://github.com/Phishing-Database/phishing/pull/353 https://github.com/Phishing-Database/phishing/pull/362   March 19, 2024 <br>
-`nico[.]sa`                              https://github.com/Phishing-Database/phishing/pull/366 <br>
-`theaerie[.]ca`                          https://github.com/Phishing-Database/phishing/pull/367 <br>
-`applesforfred[.]com`                    https://github.com/Phishing-Database/phishing/pull/369 <br>
-`iwan2travel[.]com`                      https://github.com/Phishing-Database/phishing/pull/370 <br>
-`littleswanaircon[.]com[.]sg`            https://github.com/Phishing-Database/phishing/pull/372 <br>
-`westernautomobileassembly[.]com`        https://github.com/Phishing-Database/phishing/pull/376 <br>
-`azezieldraconous[.]com`                 https://github.com/Phishing-Database/phishing/pull/381 <br>
-`foreverfarley[.]com`                    https://github.com/Phishing-Database/phishing/pull/387 <br>
-`safecartusa[.]com`                      https://github.com/Phishing-Database/phishing/pull/391 <br>
-`jestertunes[.]com`                      https://github.com/Phishing-Database/phishing/pull/393 <br>
-`technowide[.]com[.]tr`                  https://github.com/Phishing-Database/phishing/pull/396 <br>
-`carnesboinobre[.]com[.]br`              https://github.com/Phishing-Database/phishing/pull/398 <br>
-`englishplusmore[.]com`                  https://github.com/Phishing-Database/phishing/pull/404 <br>
-`bkengineersindia[.]com`                 https://github.com/Phishing-Database/phishing/pull/405 <br>
-`pescacancun[.]com`                      https://github.com/Phishing-Database/phishing/pull/406 <br>
-`wisbechguide[.]uk`                      https://github.com/Phishing-Database/phishing/pull/408 <br>
-`cantabriaeventos.com`                   https://github.com/Phishing-Database/phishing/pull/410 <br>
-`brunotasso[.]com[.]br`                  https://github.com/Phishing-Database/phishing/pull/413 <br>
-`bersowir[.]org`                         https://github.com/Phishing-Database/phishing/pull/413 <br>
-`cbcaps[.]shop`                          https://github.com/Phishing-Database/phishing/pull/417 <br>
-`race2zerogolf.za.com`                   https://github.com/Phishing-Database/phishing/pull/418 <br>
-`ijconnects[.]com`                       https://github.com/Phishing-Database/phishing/pull/421 <br>
-`ergoterapiacaribu[.]ch`                 https://github.com/Phishing-Database/phishing/pull/426 <br>
-`abcmueblesbogota[.]com`                 https://github.com/Phishing-Database/phishing/pull/432 <br>
-`reluzformaturas[.]com[.]br`             https://github.com/Phishing-Database/phishing/pull/435 <br>
-`intrinsicisle[.]za[.]com`               https://github.com/Phishing-Database/phishing/pull/452 <br>
-`havenhills[.]za[.]com`                  https://github.com/Phishing-Database/phishing/pull/459 <br>
-`lebomashilo[.]co[.]za`                  https://github.com/Phishing-Database/phishing/pull/462 <br>
-`benyex[.]cl`                            https://github.com/Phishing-Database/phishing/pull/468 <br>
-`albapietra[.]com[.]br`                  https://github.com/Phishing-Database/phishing/pull/479 <br>
-`craigbrimm.com`                         https://github.com/Phishing-Database/phishing/pull/480 <br>
-`draschool[.]org`                        https://github.com/Phishing-Database/phishing/pull/488 <br>
-`blueevolution[.]it`                     https://github.com/Phishing-Database/phishing/pull/489 <br>
-`diezestrellas[.]com`                    https://github.com/Phishing-Database/phishing/pull/490 <br>
-`kidsacademyprayagraj[.]com`             https://github.com/Phishing-Database/phishing/pull/491 <br>
-
-#### de-prioritized actively following group - October 2024
-
-`astraladvertising[.]com`                https://urlscan.io/search/#page.domain%3Aastraladvertising.com <br>
-`peepaltreeadvertising[.]com`            https://urlscan.io/search/#page.domain%3Apeepaltreeadvertising.com <br>
-`dhananjayshinde[.]com`                  https://urlscan.io/search/#page.domain%3Adhananjayshinde.com <br>
-`moyindia[.]com`                         https://urlscan.io/result/d52bbc4e-ed74-4a2a-b2d7-9b086d3b83f2/ <br>
-`pvcelnuestroguatemala.com`              https://urlscan.io/search/#page.domain%3Apvcelnuestroguatemala.com <br>
-`bulletballgames.com`                    https://urlscan.io/result/089e8261-4095-496d-a6f7-e9d0cc2fd528/ <br>
-`vnsupvc[.]com`                          https://urlscan.io/search/#page.domain:%22vnsupvc.com%22 <br>
-`zowvo[.]com`                            https://urlscan.io/search/#page.domain%3Azowvo.com <br>
-`kpd34[.]ru`                             https://urlscan.io/search/#page.domain%3Akpd34.ru <br>
-`mahakaltools[.]in`                      https://urlscan.io/search/#page.domain%3Amahakaltools.in <br>
-`camping[.]pantanal[.]ch`                https://urlscan.io/result/b9554f3e-cc3e-47fb-a0ea-4dc6470b0651/ <br>
-`alcollegeofeducation[.]org`             https://urlscan.io/search/#page.domain%3Aalcollegeofeducation.org <br>
-
-
-`demo[.]musangking[.]com[.]my`           https://github.com/Phishing-Database/phishing/pull/549   December 16, 2024 <br>
-`bohlepropiedades[.]com`                 https://github.com/Phishing-Database/phishing/pull/631   January 5, 2025 <br>
-`consultedigital[.]com`                  https://github.com/Phishing-Database/phishing/pull/680   January 16, 2025 <br>
-`workmyweb[.]ro`                         https://github.com/Phishing-Database/phishing/pull/721   January 25, 2025 <br>
-`portalunimedcrs[.]com[.]br`             https://github.com/Phishing-Database/phishing/pull/725   January 27, 2025 <br>
-`mbnutsstore[.]com`                      https://github.com/Phishing-Database/phishing/pull/727   January 27, 2025 <br>
-`neroendustri[.]com`                     https://github.com/Phishing-Database/phishing/pull/729   January 29, 2025 <br>
-`tojsat[.]net`                           https://github.com/Phishing-Database/phishing/pull/738   February 1, 2025 <br>
-`sonuforpeoplefoundation[.]org`          https://github.com/Phishing-Database/phishing/pull/744   February 3, 2025 - February 4, 2025 <br>
-
-`inspecthistoryusa[.]com`                https://urlscan.io/search/#page.domain%3Ainspecthistoryusa.com     February 6, 2025 - February 7, 2025 <br>
-`jwworldedge[.]com`                      https://urlscan.io/search/#page.domain%3Ajwworldedge.com           February 12, 2025 - February 13, 2025 <br>
-`it[.]rlc[.]org`                         https://urlscan.io/search/#page.domain%3Ait.rlc.org                February 14, 2025 - February 26, 2025 <br>
-`rehberlikvearastirmamerkezi.com.tr`     https://urlscan.io/search/#page.domain%3Arehberlikvearastirmamerkezi.com.tr February 20, 2025 - February 28, 2025 <br>
-`keyproducoes[.]com[.]br`                https://urlscan.io/search/#page.domain%3Akeyproducoes.com.br       March 4, 2025 - March 12, 2025 <br>
-`nn-studios[.]ro`                        https://urlscan.io/search/#page.domain%3Ann-studios.ro             March 13, 2025 <br>
-`mh[.]kichqnl5[.]sa[.]com`               https://urlscan.io/search/#page.domain%3Amh.kichqnl5.sa.com        March 14, 2025 <br>
-`www[.]questionsaboutcanada[.]com`       https://urlscan.io/search/#page.domain%3Aquestionsaboutcanada.com  March 18, 2025 -March 19, 2025 <br>
-`ziston[.]store`                         https://urlscan.io/search/#page.domain%3Aziston.store              March 21, 2025 - March 23, 2025 <br>
-`legaz[.]es`                             https://urlscan.io/search/#page.domain%3Alegaz.es                  March 24, 2025 - April 23, 2025 <br>
-`colegiobatistasm[.]com[.]br`            https://urlscan.io/search/#page.domain%3Acolegiobatistasm.com.br   April 24, 2025 <br>
-`danila98[.]ru`                          https://urlscan.io/search/#page.domain%3Adanila98.ru               April 25, 2025 - April 27, 2025 <br>
-`haoplumbing[.]com`                      https://urlscan.io/search/#page.domain%3Ahaoplumbing.com           May 3, 2025 - May 4, 2025 <br>
-`nefedovprog[.]ru`                       https://urlscan.io/search/#page.domain%3Anefedovprog.ru            May 5, 2025 - May 6, 2025 <br>
-`goldenstatehayinc[.]com`                https://urlscan.io/search/#page.domain%3Agoldenstatehayinc.com     May 7, 2025 - May 15, 2025 <br>
-`speedexlojistik[.]com`                  https://github.com/Phishing-Database/phishing/pull/819             May 18, 2025 <br>
-`academicagent[.]net`                    https://github.com/Phishing-Database/phishing/pull/823             May 19, 2025 - July 9, 2025 <br>
-`mentheaparis[.]fr`                      https://urlscan.io/search/#page.domain%3Amentheaparis.fr           May 30, 2025 - June 4, 2025
-`soleritraders[.]com`                    https://urlscan.io/search/#page.domain%3Asoleritraders.com         June 3, 2025 - June 6, 2025
-`bursaparkeustasi[.]com`                 https://github.com/Phishing-Database/phishing/pull/890             June 10, 2025 - present <br>
-`api[.]mgcconsultoria[.]com[.]br`        https://urlscan.io/search/#page.domain%3Aapi.mgcconsultoria.com.br June 27, 2025 <br>
-`esmrepresentacoes[.]com[.]br`           https://urlscan.io/search/#page.domain%3Aesmrepresentacoes.com.br  July 1, 2025 - July 5, 2025 <br>
-`alphaderma[.]co[.]uk`                   https://urlscan.io/search/#page.domain%3Aalphaderma.co.uk          July 13, 2025 - July 15, 2025 <br>
-`medsculpt[.]co[.]za`                    https://urlscan.io/search/#page.domain%3Amedsculpt.co.za           July 16, 2025 - July 17, 2025 <br>
-`visteb[.]ir`                            https://urlscan.io/search/#page.domain%3Avisteb.ir                 July 19, 2025 - July 21, 2025 <br>
-`zoomdeportivoweb[.]com[.]ar`            https://urlscan.io/search/#page.domain%3Azoomdeportivoweb.com.ar   July 22, 2025 <br>
-`yoraraenergie[.]co[.]za`                https://urlscan.io/search/#page.domain%3Ayoraraenergie.co.za       July 24, 2025 - August 3, 2025 <br>
-
-`danmartin[.]ro`                         https://github.com/Phishing-Database/phishing/pull/869             August 11, 2025 <br>
-`catenacciovintage[.]com`                https://github.com/Phishing-Database/phishing/pull/878             August 13, 2025 <br>
-
-
-
+| Domain                                            | Active Dates                         | urlscan/Phishing-DB                                                                                                                                                                                       |
+| ------------------------------------------------- | ------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| jinaka[.]com                                      | January 25 - May 5, 2021             | [urlscan.io](https://urlscan.io/search/#page.domain%3Ajinaka.com)                                                                                                                                         |
+| godsrods[.]com                                    | May 7 - July 8, 2021                 | [urlscan.io](https://urlscan.io/search/#page.domain%3Agodsrods.com)                                                                                                                                       |
+| logostickerei[.]ch                                | July 14-16, 2021                     | [urlscan.io](https://urlscan.io/search/#page.domain%3Alogostickerei.ch)                                                                                                                                   |
+| imk9[.]com                                        | July 22-26, 2021                     | [urlscan.io](https://urlscan.io/search/#page.domain%3Aimk9.com)                                                                                                                                           |
+| foxcrete[.]com                                    | July 29 - August 24, 2021            | [urlscan.io](https://urlscan.io/search/#page.domain%3Afoxcrete.com)                                                                                                                                       |
+| ipfwstudenthousing[.]com                          | August 9-18, 2021                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Aipfwstudenthousing.com)                                                                                                                             |
+| rivervalleyrvatlakeconroe[.]com                   | August 31 - October 12, 2021         | [urlscan.io](https://urlscan.io/search/#page.domain%3Arivervalleyrvatlakeconroe.com)                                                                                                                      |
+| rprconventioncentre[.]com                         | September 1, 2021                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Arprconventioncentre.com)                                                                                                                            |
+| yashinstagrocers[.]ca                             | September 4-7, 2021                  | [urlscan.io](https://urlscan.io/search/#page.domain%3Ayashinstagrocers.ca)                                                                                                                                |
+| worldsafaritravel[.]com                           | September 7, 2021                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Aworldsafaritravel.com)                                                                                                                              |
+| skylinecrete[.]com                                | September 10, 2021                   | [urlscan.io](https://urlscan.io/search/#page.domain%3Askylinecrete.com)                                                                                                                                   |
+| amoonstonejewel[.]com                             | September 10-16, 2021                | [urlscan.io](https://urlscan.io/search/#page.domain%3Aamoonstonejewel.com)                                                                                                                                |
+| thecondomproject[.]org                            | September 28-29, 2021                | [urlscan.io](https://urlscan.io/search/#page.domain%3Athecondomproject.org)                                                                                                                               |
+| fashiongearhk[.]com                               | October 15 - November 12, 2021       | [urlscan.io](https://urlscan.io/search/#page.domain%3Afashiongearhk.com)                                                                                                                                  |
+| budsbud[.]com                                     | December 21, 2021                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Abudsbud.com)                                                                                                                                        |
+| radiocakrabandung[.]com                           | December 29, 2021                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Aradiocakrabandung.com)                                                                                                                              |
+| uitcase[.]com                                     | January 2, 2022                      | [urlscan.io](https://urlscan.io/search/#page.domain%3Auitcase.com)                                                                                                                                        |
+| karencheng[.]com[.]au                             | January 5-12, 2022                   | [urlscan.io](https://urlscan.io/search/#page.domain%3Akarencheng.com.au)                                                                                                                                  |
+| maximrecovery[.]co[.]uk                           | January 5-9, 2022                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Amaximrecovery.co.uk)                                                                                                                                |
+| microcorporate[.]com                              | January 13-26, 2022                  | [urlscan.io](https://urlscan.io/search/#page.domain%3Amicrocorporate.com)                                                                                                                                 |
+| vintagecafeandbar[.]com                           | January 24, 2022                     | [urlscan.io](https://urlscan.io/search/#page.domain%3Avintagecafeandbar.com)                                                                                                                              |
+| clikali[.]re                                      | February 7-9, 2022                   | [urlscan.io](https://urlscan.io/search/#page.domain%3Aclikali.re)                                                                                                                                         |
+| zemcon[.]com[.]pk                                 | February 11, 2022                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Azemcon.com.pk)                                                                                                                                      |
+| intranet[.]semae[.]rs[.]gov[.]br                  | February 15-22, 2022                 | [urlscan.io](https://urlscan.io/search/#page.domain%3Aintranet.semae.rs.gov.br)                                                                                                                           |
+| divinemoving[.]site                               | February 23, 2022                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Adivinemoving.site)                                                                                                                                  |
+| wrightcomputing[.]com                             | February 24-26, 2022                 | [urlscan.io](https://urlscan.io/search/#page.domain%3Awrightcomputing.com)                                                                                                                                |
+| www[.]beautyart[.]tn                              | February 24, 2022                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Awww.beautyart.tn)                                                                                                                                   |
+| isgrioja[.]com                                    | March 7-10, 2022                     | [urlscan.io](https://urlscan.io/search/#page.domain%3Aisgrioja.com)                                                                                                                                       |
+| iteeseyehospital[.]com                            | March 16-23, 2022                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Aiteeseyehospital.com)                                                                                                                               |
+| le194[.]fr                                        | March 30 - April 6, 2022             | [urlscan.io](https://urlscan.io/search/#page.domain%3Ale194.fr)                                                                                                                                           |
+| jilbab[.]ir                                       | April 5-11, 2022                     | [urlscan.io](https://urlscan.io/search/#page.domain%3Ajilbab.ir)                                                                                                                                          |
+| fanikishadvertising[.]com                         | April 10-11, 2022                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Afanikishadvertising.com)                                                                                                                            |
+| gas[.]inf[.]br                                    | April 11-22, 2022                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Agas.inf.br)                                                                                                                                         |
+| onlytarikul[.]info                                | April 14-19, 2022                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Aonlytarikul.info)                                                                                                                                   |
+| intellactgn[.]com                                 | April 22-26, 2022                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Aintellactgn.com)                                                                                                                                    |
+| premierforestry[.]net                             | April 29 - May 3, 2022               | [urlscan.io](https://urlscan.io/search/#page.domain%3Apremierforestry.net)                                                                                                                                |
+| unistartg[.]com                                   | May 6, 2022                          | [urlscan.io](https://urlscan.io/search/#page.domain%3Aunistartg.com)                                                                                                                                      |
+| ufabetsc[.]com                                    | May 8-17, 2022                       | [urlscan.io](https://urlscan.io/search/#page.domain%3Aufabetsc.com)                                                                                                                                       |
+| www[.]fin45[.]net                                 | May 10, 2022                         | [urlscan.io](https://urlscan.io/search/#page.domain%3Awww.fin45.net)                                                                                                                                      |
+| kissmyball[.]com                                  | May 19-20, 2022                      | [urlscan.io](https://urlscan.io/search/#page.domain%3Akissmyball.com)                                                                                                                                     |
+| hcnconnect[.]in                                   | May 21-28, 2022                      | [urlscan.io](https://urlscan.io/search/#page.domain%3Ahcnconnect.in)                                                                                                                                      |
+| kreondsc[.]com                                    | May 30, 2022                         | [urlscan.io](https://urlscan.io/search/#page.domain%3Akreondsc.com)                                                                                                                                       |
+| kek-technik[.]com                                 | May 31 - June 6, 2022                | [urlscan.io](https://urlscan.io/search/#page.domain%3Akek-technik.com)                                                                                                                                    |
+| ndm-gmbh[.]ch                                     | Jaune 8, 2022                        | [urlscan.io](https://urlscan.io/search/#page.domain%3Andm-gmbh.ch)                                                                                                                                        |
+| cefnogi[.]com                                     | June 9-12, 2022                      | [urlscan.io](https://urlscan.io/search/#page.domain%3Acefnogi.com)                                                                                                                                        |
+| cryptocurrencyhq[.]org                            | June 15-22, 2022                     | [urlscan.io](https://urlscan.io/search/#page.domain%3Acryptocurrencyhq.org)                                                                                                                               |
+| bestbusinessvideos[.]net                          | June 23 - July 6, 2022               | [urlscan.io](https://urlscan.io/search/#page.domain%3Abestbusinessvideos.net)                                                                                                                             |
+| antlertrader[.]com                                | June 28 - July 2, 2022               | [urlscan.io](https://urlscan.io/search/#page.domain%3Aantlertrader.com)                                                                                                                                   |
+| divinesupportedliving[.]co[.]uk                   | June 30 - July 12, 2022              | [urlscan.io](https://urlscan.io/search/#page.domain%3Adivinesupportedliving.co.uk)                                                                                                                        |
+| dsjuliette[.]com                                  | July 11-13, 2022                     | [urlscan.io](https://urlscan.io/search/#page.domain%3Adsjuliette.com)                                                                                                                                     |
+| stihec[.]si                                       | July 16-26, 2022                     | [urlscan.io](https://urlscan.io/search/#page.domain%3Astihec.si)                                                                                                                                          |
+| decouvrir-lemonde[.]com                           | July 28 - August 4, 2022             | [urlscan.io](https://urlscan.io/search/#page.domain%3Adecouvrir-lemonde.com)                                                                                                                              |
+| casibel[.]fr                                      | August 3-8, 2022                     | [urlscan.io](https://urlscan.io/search/#page.domain%3Acasibel.fr)                                                                                                                                         |
+| elclubdelamama[.]com                              | September 7, 2022                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Aelclubdelamama.com)                                                                                                                                 |
+| optimii[.]be                                      | September 8 - October 1, 2022        | [urlscan.io](https://urlscan.io/search/#page.domain%3Aoptimii.be)                                                                                                                                         |
+| epistemeinstituto[.]com                           | October 25 - November 16, 2022       | [urlscan.io](https://urlscan.io/search/#page.domain%3Aepistemeinstituto.com)                                                                                                                              |
+| ilqaa[.]com                                       | October 12-17, 2022                  | [urlscan.io](https://urlscan.io/search/#page.domain%3Ailqaa.com)                                                                                                                                          |
+| redgeraniumrestaurant[.]com                       | October 19-24, 2022                  | [urlscan.io](https://urlscan.io/search/#page.domain%3Aredgeraniumrestaurant.com)                                                                                                                          |
+| rapaire[.]org                                     | November 9, 2022                     | [urlscan.io](https://urlscan.io/search/#page.domain%3Arapaire.org)                                                                                                                                        |
+| rubberflooringindonesia[.]com                     | November 18-23, 2022                 | [urlscan.io](https://urlscan.io/search/#page.domain%3Arubberflooringindonesia.com)                                                                                                                        |
+| cabinet-via[.]com                                 | November 25-28, 2022                 | [urlscan.io](https://urlscan.io/search/#page.domain%3Acabinet-via.com)                                                                                                                                    |
+| jomosoftware[.]tech                               | November 28 - December 6, 2022       | [urlscan.io](https://urlscan.io/search/#page.domain%3Ajomosoftware.tech)                                                                                                                                  |
+| lemunuzzaman[.]com                                | December 2-12, 2022                  | [urlscan.io](https://urlscan.io/search/#page.domain%3Alemunuzzaman.com)                                                                                                                                   |
+| alex-wohl[.]fr                                    | December 4-8, 2022                   | [urlscan.io](https://urlscan.io/search/#page.domain%3Aalex-wohl.fr)                                                                                                                                       |
+| fodyem[.]com                                  | December 12-20, 2022                 | [urlscan.io](https://urlscan.io/search/#page.domain%3Afodyem.com)                                                                                                                                         |
+| equilibre-asso[.]org                              | December 21, 2022                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Aequilibre-asso.org)                                                                                                                                 |
+| blacknativebeauty[.]com                           | December 23, 2022 - February 8, 2023 | [urlscan.io](https://urlscan.io/search/#page.domain%3Ablacknativebeauty.com)                                                                                                                              |
+| lavieillechouette[.]fr                            | January 9-12, 2023                   | [urlscan.io](https://urlscan.io/search/#page.domain%3Alavieillechouette.fr)                                                                                                                               |
+| greenmarine[.]fr                                  | January 23-30, 2023                  | [urlscan.io](https://urlscan.io/search/#page.domain%3Agreenmarine.fr)                                                                                                                                     |
+| menuiserieanile[.]fr                              | February 13-14, 2023                 | [urlscan.io](https://urlscan.io/search/#page.domain%3Amenuiserieanile.fr)                                                                                                                                 |
+| gtgamestudios[.]com                               | February 22 - March 31, 2023         | [urlscan.io](https://urlscan.io/search/#page.domain%3Agtgamestudios.com)                                                                                                                                  |
+| jgms[.]fr                                         | April 3-7, 2023                      | [urlscan.io](https://urlscan.io/search/#page.domain%3Ajgms.fr)                                                                                                                                            |
+| benjaminbocquet[.]fr                              | April 10-22, 2023                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Abenjaminbocquet.fr)                                                                                                                                 |
+| romain-rissoan[.]fr                               | April 12-17, 2023                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Aromain-rissoan.fr)                                                                                                                                  |
+| gi-web[.]fr                                       | April 18, 2023                       | [urlscan.io](https://urlscan.io/search/#page.domain%3Agi-web.fr)                                                                                                                                          |
+| novapro[.]com[.]tr                                | April 26 - May 4, 2023               | [urlscan.io](https://urlscan.io/search/#page.domain%3Anovapro.com.tr)                                                                                                                                     |
+| nipunhospital[.]com                               | May 13-15, 2023                      | [urlscan.io](https://urlscan.io/search/#page.domain%3Anipunhospital.com)                                                                                                                                  |
+| demuseasia[.]com                                  | May 19-30, 2023                      | [urlscan.io](https://urlscan.io/search/#page.domain%3Ademuseasia.com)                                                                                                                                     |
+| concretelove[.]se                                 | May 29 - June 1, 2023                | [urlscan.io](https://urlscan.io/search/#page.domain%3Aconcretelove.se)                                                                                                                                    |
+| **danielcacereslopez[.]com**                  | June 2 - September 17, 2023          | [urlscan.io](https://urlscan.io/search/#page.domain%3Adanielcacereslopez.com)                                                                                                                             |
+| minibagslovers[.]com                              | September 21, 2023                   | [urlscan.io](https://urlscan.io/search/#page.domain%3Aminibagslovers.com)                                                                                                                                 |
+| sulbran[.]com                                     | September 24 - October 4, 2023       | [urlscan.io](https://urlscan.io/search/#page.domain%3Asulbran.com)                                                                                                                                        |
+| mediacs[.]biz                                     | September 26 - October 1, 2023       | [urlscan.io](https://urlscan.io/search/#page.domain%3Amediacs.biz)                                                                                                                                        |
+| guantesroboticos[.]com                            | October 9-19, 2023                   | [urlscan.io](https://urlscan.io/search/#page.domain%3Aguantesroboticos.com)                                                                                                                               |
+| repaircenterja[.]com                              | October 21-27, 2023                  | [urlscan.io](https://urlscan.io/search/#page.domain%3Arepaircenterja.com)                                                                                                                                 |
+| bymasa[.]shop                                     | November 1-8, 2023                   | [urlscan.io](https://urlscan.io/search/#page.domain%3Abymasa.shop)                                                                                                                                        |
+| sushi32[.]ru                                      | November 11 - December 8, 2023       | [urlscan.io](https://urlscan.io/search/#page.domain%3Asushi32.ru)                                                                                                                                         |
+| festivalfomaric-dla[.]com                         | December 15-24, 2023                 | [urlscan.io](https://urlscan.io/search/#page.domain%3Afestivalfomaric-dla.com)                                                                                                                            |
+| atlasimi[.]mx                                     | December 30, 2023                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Aatlasimi.mx)                                                                                                                                        |
+| alformation54[.]fr                                | January 4-13, 2024                   | [urlscan.io](https://urlscan.io/search/#page.domain%3Aalformation54.fr)                                                                                                                                   |
+| zoriivo[.]com                                     | January 9-16, 2024                   | [urlscan.io](https://urlscan.io/search/#page.domain%3Azoriivo.com)                                                                                                                                        |
+| vosspsychology[.]com[.]au                         | January 18-24, 2024                  | [urlscan.io](https://urlscan.io/search/#page.domain%3Avosspsychology.com.au)                                                                                                                              |
+| tiendamerik[.]net                                 | January 26 - Februrary 7, 2024       | [urlscan.io](https://urlscan.io/search/#page.domain%3Atiendamerik.net)                                                                                                                                    |
+| sheffergallery[.]com                              | February 6-8, 2024                   | [urlscan.io](https://urlscan.io/search/#page.domain%3Asheffergallery.com)                                                                                                                                 |
+| firrifm[.]com                                     | February 9-13, 2024                  | [urlscan.io](https://urlscan.io/search/#page.domain%3Afirrifm.com)                                                                                                                                        |
+| sattayb[.]com                                     | February 15, 2024                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Asattayb.com)                                                                                                                                        |
+| mklogistics[.]com[.]pk                            | February 23, 2024                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Amklogistics.com.pk)                                                                                                                                 |
+| flighttouch[.]com                                 | February 26, 2024                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Aflighttouch.com)                                                                                                                                    |
+| mymetathesis[.]org                                | February 26, 2024                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Amymetathesis.org)                                                                                                                                   |
+| tempoorestaurant[.]com                            | February 28-29, 2024                 | [urlscan.io](https://urlscan.io/search/#page.domain%3Atempoorestaurant.com)                                                                                                                               |
+| vehicleutilityladder[.]com                        | March 2-4, 2024                      | [urlscan.io](https://urlscan.io/search/#page.domain%3Avehicleutilityladder.com)                                                                                                                           |
+| cedarwoodhomes[.]com[.]au                         | March 6-7, 2024                      | [urlscan.io](https://urlscan.io/search/#cedarwoodhomes.com.au)                                                                                                                                            |
+| onedailydealnow[.]com                             | March 8-11, 2024                     | [urlscan.io](https://urlscan.io/search/#onedailydealnow.com)                                                                                                                                              |
+| lovemachina[.]com                                 | March 13-18, 2024                    | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/343) [urlscan.io](https://urlscan.io/search/#lovemachina.com)                                                                            |
+| ajstelecom[.]com[.]mx                             | March 18-29, 2024                    | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/353)<br>[Phishing-DB](https://github.com/Phishing-Database/phishing/pull/362) [urlscan.io](https://urlscan.io/search/#ajstelecom.com.mx) |
+| nico[.]sa                                         | April 1, 2024                        | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/366) [urlscan.io](https://urlscan.io/search/#nico.sa)                                                                                    |
+| theaerie[.]ca                                     | April 2, 2024                        | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/367) [urlscan.io](https://urlscan.io/search/#theaerie.ca)                                                                                |
+| applesforfred[.]com                               | April 4-5, 2024                      | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/369) [urlscan.io](https://urlscan.io/search/#applesforfred.com)                                                                          |
+| iwan2travel[.]com                                 | April 5-7, 2024                      | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/370) [urlscan.io](https://urlscan.io/search/#iwan2travel.com)                                                                            |
+| littleswanaircon[.]com[.]sg                       | April 7-12, 2024                     | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/372) [urlscan.io](https://urlscan.io/search/#littleswanaircon.com.sg)                                                                    |
+| westernautomobileassembly[.]com                   | April 15-19, 2024                    | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/376) [urlscan.io](https://urlscan.io/search/#westernautomobileassembly.com)                                                              |
+| azezieldraconous[.]com                            | April 21 - May 24, 2024              | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/381) [urlscan.io](https://urlscan.io/search/#azezieldraconous.com)                                                                       |
+| foreverfarley[.]com                               | April 26-27, 2024                    | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/387) [urlscan.io](https://urlscan.io/search/#foreverfarley.com)                                                                          |
+| safecartusa[.]com                                 | April 27-28, 2024                    | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/391) [urlscan.io](https://urlscan.io/search/#safecartusa.com)                                                                            |
+| jestertunes[.]com                                 | April 30 - May 5, 2024               | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/393) [urlscan.io](https://urlscan.io/search/#jestertunes.com)                                                                            |
+| technowide[.]com[.]tr                             | May 7 - June 16, 2024                | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/396) [urlscan.io](https://urlscan.io/search/#technowide.com.tr)                                                                          |
+| carnesboinobre[.]com[.]br                         | May 13-17, 2024                      | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/398) [urlscan.io](https://urlscan.io/search/#carnesboinobre.com.br)                                                                      |
+| englishplusmore[.]com                             | May 28, 2024                         | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/404) [urlscan.io](https://urlscan.io/search/#englishplusmore.com)                                                                        |
+| bkengineersindia[.]com                            | May 29-31, 2024                      | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/405) [urlscan.io](https://urlscan.io/search/#bkengineersindia.com)                                                                       |
+| pescacancun[.]com                                 | June 2-3, 2024                       | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/406) [urlscan.io](https://urlscan.io/search/#pescacancun.com)                                                                            |
+| wisbechguide[.]uk                                 | June 4-10, 2024                      | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/408) [urlscan.io](https://urlscan.io/search/#wisbechguide.uk)                                                                            |
+| cantabriaeventos[.]com                            | June 10-12, 2024                     | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/410) [urlscan.io](https://urlscan.io/search/#cantabriaeventos.com)                                                                       |
+| brunotasso[.]com[.]br                             | June 14-16, 2024                     | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/413) [urlscan.io](https://urlscan.io/search/#brunotasso.com.br)                                                                          |
+| bersowir[.]org                                    | June 18-20, 2024                     | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/413) [urlscan.io](https://urlscan.io/search/#bersowir.org)                                                                               |
+| cbcaps[.]shop                                     | June 19-20, 2024                     | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/417) [urlscan.io](https://urlscan.io/search/#cbcaps.shop)                                                                                |
+| race2zerogolf[.]za[.]com                          | June 21, 2024                        | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/418) [urlscan.io](https://urlscan.io/search/#race2zerogolf.za.com)                                                                       |
+| ijconnects[.]com                                  | June 22-23, 2024                     | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/421) [urlscan.io](https://urlscan.io/search/#ijconnects.com)                                                                             |
+| ergoterapiacaribu[.]ch                            | June 24-25, 2024                     | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/426) [urlscan.io](https://urlscan.io/search/#ergoterapiacaribu.ch)                                                                       |
+| abcmueblesbogota[.]com                            | June 26 - July 10, 2024              | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/432) [urlscan.io](https://urlscan.io/search/#abcmueblesbogota.com)                                                                       |
+| reluzformaturas[.]com[.]br                        | July 2-11, 2024                      | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/435) [urlscan.io](https://urlscan.io/search/#reluzformaturas.com.br)                                                                     |
+| intrinsicisle[.]za[.]com                          | July 14-19, 2024                     | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/452) [urlscan.io](https://urlscan.io/search/#intrinsicisle.za.com)                                                                       |
+| havenhills[.]za[.]com                             | July 18-22, 2024                     | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/459) [urlscan.io](https://urlscan.io/search/#havenhills.za.com)                                                                          |
+| lebomashilo[.]co[.]za                             | July 25-29, 2024                     | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/462) [urlscan.io](https://urlscan.io/search/#lebomashilo.co.za)                                                                          |
+| benyex[.]cl                                       | July 31 - August 3, 2024             | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/468) [urlscan.io](https://urlscan.io/search/#benyex.cl)                                                                                  |
+| albapietra[.]com[.]br                             | September 7, 2024                    | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/479) [urlscan.io](https://urlscan.io/search/#albapietra.com.br)                                                                          |
+| craigbrimm[.]com                                  | September 15-22, 2024                | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/480) [urlscan.io](https://urlscan.io/search/#craigbrimm.com)                                                                             |
+| draschool[.]org                                   | September 26-28, 2024                | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/488) [urlscan.io](https://urlscan.io/search/#draschool.org)                                                                              |
+| blueevolution[.]it                                | September 30 - October 1, 2024       | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/489) [urlscan.io](https://urlscan.io/search/#blueevolution.it)                                                                           |
+| diezestrellas[.]com                               | October 3, 2024                      | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/490) [urlscan.io](https://urlscan.io/search/#diezestrellas.com)                                                                          |
+| kidsacademyprayagraj[.]com                        | October 4-7, 2024                    | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/491) [urlscan.io](https://urlscan.io/search/#kidsacademyprayagraj.com)                                                                   |
+| astraladvertising[.]com                           | October 11, 2024                     | [urlscan.io](https://urlscan.io/search/#page.domain%3Aastraladvertising.com)                                                                                                                              |
+| peepaltreeadvertising[.]com                       | October 14-16, 2024                  | [urlscan.io](https://urlscan.io/search/#page.domain%3Apeepaltreeadvertising.com)                                                                                                                          |
+| dhananjayshinde[.]com                             | October 21-22, 2024                  | [urlscan.io](https://urlscan.io/search/#page.domain%3Adhananjayshinde.com)                                                                                                                                |
+| moyindia[.]com                                    | October 25, 2024                     | [urlscan.io](https://urlscan.io/result/d52bbc4e-ed74-4a2a-b2d7-9b086d3b83f2/)                                                                                                                             |
+| pvcelnuestroguatemala[.]com                       | October 26 - November 1, 2024        | [urlscan.io](https://urlscan.io/search/#page.domain%3Apvcelnuestroguatemala.com)                                                                                                                          |
+| bulletballgames[.]com                             | November 3, 2024                     | [urlscan.io](https://urlscan.io/result/089e8261-4095-496d-a6f7-e9d0cc2fd528/)                                                                                                                             |
+| vnsupvc[.]com                                     | November 8, 2024                     | [urlscan.io](https://urlscan.io/search/#page.domain:%22vnsupvc.com%22)                                                                                                                                    |
+| zowvo[.]com                                       | November 13-14, 2024                 | [urlscan.io](https://urlscan.io/search/#page.domain%3Azowvo.com)                                                                                                                                          |
+| kpd34[.]ru                                        | November 17, 2024                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Akpd34.ru)                                                                                                                                           |
+| mahakaltools[.]in                                 | November 29 - December 2, 2024       | [urlscan.io](https://urlscan.io/search/#page.domain%3Amahakaltools.in)                                                                                                                                    |
+| camping[.]pantanal[.]ch                           | December 3, 2024                     | [urlscan.io](https://urlscan.io/result/b9554f3e-cc3e-47fb-a0ea-4dc6470b0651/)                                                                                                                             |
+| alcollegeofeducation[.]org                        | December 12-13, 2024                 | [urlscan.io](https://urlscan.io/search/#page.domain%3Aalcollegeofeducation.org)                                                                                                                           |
+| demo[.]musangking[.]com[.]my                      | December 16-26, 2024                 | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/549) [urlscan.io](https://urlscan.io/search/#demo.musangking.com.my)                                                                     |
+| bohlepropiedades[.]com                            | January 5-7, 2025                    | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/631) [urlscan.io](https://urlscan.io/search/#bohlepropiedades.com)                                                                       |
+| consultedigital[.]com                             | January 16-22, 2025                  | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/680) [urlscan.io](https://urlscan.io/search/#consultedigital.com)                                                                        |
+| workmyweb[.]ro                                    | January 25-26, 2025                  | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/721) [urlscan.io](https://urlscan.io/search/#workmyweb.ro)                                                                               |
+| mbnutsstore[.]com                                 | January 27-28, 2025                  | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/727) [urlscan.io](https://urlscan.io/search/#mbnutsstore.com)                                                                            |
+| neroendustri[.]com                                | January 29-31, 2025                  | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/729) [urlscan.io](https://urlscan.io/search/#neroendustri.com)                                                                           |
+| tojsat[.]net                                      | February 1-2, 2025                   | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/738) [urlscan.io](https://urlscan.io/search/#tojsat.net)                                                                                 |
+| sonuforpeoplefoundation[.]org                     | February 3-4, 2025                   | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/744) [urlscan.io](https://urlscan.io/search/#sonuforpeoplefoundation.org)                                                                |
+| inspecthistoryusa[.]com                           | February 6-7, 2025                   | [urlscan.io](https://urlscan.io/search/#page.domain%3Ainspecthistoryusa.com)                                                                                                                              |
+| jwworldedge[.]com                                 | February 12-13, 2025                 | [urlscan.io](https://urlscan.io/search/#page.domain%3Ajwworldedge.com)                                                                                                                                    |
+| it[.]rlc[.]org                                    | February 14-26, 2025                 | [urlscan.io](https://urlscan.io/search/#page.domain%3Ait.rlc.org)                                                                                                                                         |
+| rehberlikvearastirmamerkezi.com.tr                | February 20-28, 2025                 | [urlscan.io](https://urlscan.io/search/#page.domain%3Arehberlikvearastirmamerkezi.com.tr)                                                                                                                 |
+| keyproducoes[.]com[.]br                           | March 4-12, 2025                     | [urlscan.io](https://urlscan.io/search/#page.domain%3Akeyproducoes.com.br)                                                                                                                                |
+| nn-studios[.]ro                                   | March 13, 2025                       | [urlscan.io](https://urlscan.io/search/#page.domain%3Ann-studios.ro)                                                                                                                                      |
+| mh[.]kichqnl5[.]sa[.]com                          | March 14, 2025                       | [urlscan.io](https://urlscan.io/search/#page.domain%3Amh.kichqnl5.sa.com)                                                                                                                                 |
+| www[.]questionsaboutcanada[.]com                  | March 18-19, 2025                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Aquestionsaboutcanada.com)                                                                                                                           |
+| ziston[.]store                                    | March 21-23, 2025                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Aziston.store)                                                                                                                                       |
+| legaz[.]es                                        | March 24 - April 23, 2025            | [urlscan.io](https://urlscan.io/search/#page.domain%3Alegaz.es)                                                                                                                                           |
+| colegiobatistasm[.]com[.]br                       | April 24, 2025                       | [urlscan.io](https://urlscan.io/search/#page.domain%3Acolegiobatistasm.com.br)                                                                                                                            |
+| danila98[.]ru                                     | April 25-27, 2025                    | [urlscan.io](https://urlscan.io/search/#page.domain%3Adanila98.ru)                                                                                                                                        |
+| haoplumbing[.]com                                 | May 3-4, 2025                        | [urlscan.io](https://urlscan.io/search/#page.domain%3Ahaoplumbing.com)                                                                                                                                    |
+| nefedovprog[.]ru                                  | May 5-6, 2025                        | [urlscan.io](https://urlscan.io/search/#page.domain%3Anefedovprog.ru)                                                                                                                                     |
+| goldenstatehayinc[.]com                           | May 7-15, 2025                       | [urlscan.io](https://urlscan.io/search/#page.domain%3Agoldenstatehayinc.com)                                                                                                                              |
+| speedexlojistik[.]com                             | May 17-19, 2025                      | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/819) [urlscan.io](https://urlscan.io/search/#speedexlojistik.com)                                                                        |
+| academicagent[.]net                               | May 19 - July 9, 2025                | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/823) [urlscan.io](https://urlscan.io/search/#academicagent.net)                                                                          |
+| mentheaparis[.]fr                                 | May 30 - June 4, 2025                | [urlscan.io](https://urlscan.io/search/#page.domain%3Amentheaparis.fr)                                                                                                                                    |
+| soleritraders[.]com                               | June 3-6, 2025                       | [urlscan.io](https://urlscan.io/search/#page.domain%3Asoleritraders.com)                                                                                                                                  |
+| bursaparkeustasi[.]com                        | June 10, 2025 - present              | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/890) [urlscan.io](https://urlscan.io/search/#bursaparkeustasi.com)                                                                       |
+| api[.]mgcconsultoria[.]com[.]br                   | June 27, 2025                        | [urlscan.io](https://urlscan.io/search/#page.domain%3Aapi.mgcconsultoria.com.br)                                                                                                                          |
+| esmrepresentacoes[.]com[.]br                      | July 1-5, 2025                       | [urlscan.io](https://urlscan.io/search/#page.domain%3Aesmrepresentacoes.com.br)                                                                                                                           |
+| alphaderma[.]co[.]uk                              | July 13-15, 2025                     | [urlscan.io](https://urlscan.io/search/#page.domain%3Aalphaderma.co.uk)                                                                                                                                   |
+| medsculpt[.]co[.]za                               | July 16-17, 2025                     | [urlscan.io](https://urlscan.io/search/#page.domain%3Amedsculpt.co.za)                                                                                                                                    |
+| visteb[.]ir                                       | July 19-21, 2025                     | [urlscan.io](https://urlscan.io/search/#page.domain%3Avisteb.ir)                                                                                                                                          |
+| zoomdeportivoweb[.]com[.]ar                       | July 22, 2025                        | [urlscan.io](https://urlscan.io/search/#page.domain%3Azoomdeportivoweb.com.ar)                                                                                                                            |
+| yoraraenergie[.]co[.]za                           | July 24 - August 3, 2025             | [urlscan.io](https://urlscan.io/search/#page.domain%3Ayoraraenergie.co.za)                                                                                                                                |
+| danmartin[.]ro                                    | August 5-11, 2025                    | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/869) [urlscan.io](https://urlscan.io/search/#danmartin.ro)                                                                               |
+| catenacciovintage[.]com                           | August 13-17, 2025                   | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/878) [urlscan.io](https://urlscan.io/search/#catenacciovintage.com)                                                                      |
+| crystalmediatech[.]com                            | August 18-19, 2025                   | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/896) [urlscan.io](https://urlscan.io/search/#crystalmediatech.com)                                                                       |
+| wave-eg[.]com                                     | August 20-22, 2025                   | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/906) [urlscan.io](https://urlscan.io/search/#wave-eg.com)                                                                                |
+| gmhprimellc[.]com                                 | August 21-22, 2025                   | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/909) [urlscan.io](https://urlscan.io/search/#gmhprimellc.com)                                                                            |
+| xn--vigrdemokrati-kmb[.]se<br>vigördemokrati[.]se | August 25 - September 9, 2025        | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/911) [urlscan.io](https://urlscan.io/search/#xn--vigrdemokrati-kmb.se)                                                                   |
+| coopexpresotulcan[.]com                           | September 10, 2025 - present         | [Phishing-DB](https://github.com/Phishing-Database/phishing/pull/917) [urlscan.io](https://urlscan.io/search/#coopexpresotulcan.com)                                                                      |
 
 
 [Virus Total collection](https://www.virustotal.com/gui/collection/5b7e996c553034dddc8c690ea6be0adb3182b0fa96ce6a8b29627e165fb47f38)
